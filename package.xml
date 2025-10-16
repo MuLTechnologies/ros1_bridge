@@ -7,6 +7,8 @@
   <maintainer email="dthomas@osrfoundation.org">Dirk Thomas</maintainer>
   <license>Apache License 2.0</license>
 
+  <depend>backward_ros</depend>
+
   <buildtool_depend>ament_cmake</buildtool_depend>
   <buildtool_depend>ament_index_python</buildtool_depend>
   <buildtool_depend>python3-catkin-pkg-modules</buildtool_depend>
